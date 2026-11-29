@@ -4,6 +4,10 @@
 
 [Re: TeleVIP](https://github.com/Xposed-Modules-Repo/io.github.re_televip.televip) 的本地解锁补丁，去除服务器判决、付费门控与盗版判定弹窗。仅供研究与自用。
 
+## 背景
+
+上游是开源项目 [TeleVip](https://github.com/mustafa1dev/TeleVip-LSPosed)（GPL-3.0）。作者 1.5.4 起改名 Re: TeleVIP、闭源并转为订阅制，而 1.5.3 及以前仍按 GPL-3.0 发布。本仓库据此提供本地解锁补丁，仅作研究、学习与自用。
+
 ## 下载
 
 见 [Releases](../../releases)，校验值见 [SHA256SUMS.txt](SHA256SUMS.txt)。
