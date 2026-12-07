@@ -7,3 +7,4 @@ d744d0badda877790127c3fb3faa7cff071666fedf0f03f0c89a9816bbc4d00f  ReTeleVip-1.8.
 3446120500c2bf8dfcb2dabb0f9a05b169e2bc4b9d2208b9ad0fa1847334b44d  ReTeleVip-1.8.2-unlocked.apk
 c94a4fe2b0fac44edba6ddd1e3ab0ec037abcafd615531af6f810e48e2cde5e8  ReTeleVip-1.8.3-unlocked.apk
 f61f4829f29944afc50c6fe789ce3458b492902d05831db571274733fe4debf7  ReTeleVip-1.8.4-unlocked.apk
+91f8ac2b127bc525f76bf81dda190dc8bbdc3bfce4d45f4b1dc5abf47d4d48bc  ReTeleVip-1.9-unlocked.apk
