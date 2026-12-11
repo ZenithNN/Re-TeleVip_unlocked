@@ -401,8 +401,8 @@ def apply_ad_localization(smali_dir):
     txt2, n = pat.subn(lambda m: 'const-string v0, "' + kw + '"', txt)
     assert n == 1, f"广告名单兜底替换次数异常: {n}"
     write_smali_file(smali_dir, cls, txt2)
-    print(f"  - {cls}.l() 本地广告名单兜底 -> 内置 {len(AD_KEYWORDS)} 个关键词")
-    decl = find_method_decl(smali_dir, cls, r'\.method\s+public\s+static\s+l\(\)Ljava/util/List;')
+    decl = find_method_decl(smali_dir, cls, r'\.method\s+public\s+static\s+[A-Za-z_$][\w$]*\(\)Ljava/util/List;')
+    print(f"  - {cls}.{decl.split()[-1]} 本地广告名单兜底 -> 内置 {len(AD_KEYWORDS)} 个关键词")
     return (cls, decl)
 
 
