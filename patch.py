@@ -212,13 +212,17 @@ def locate(smali_dir):
             break
     assert premium, "未找到高级版子系统类（PremiumPass + 返回凭证类的方法）"
 
-    # 3) 盗版判决：唯一含 "CloneKillVerdict"
-    judge = classes_containing(smali_dir, 'CloneKillVerdict')
+    # 3) 盗版判决：唯一含判决 SharedPreferences 键（1.6~2.0.11 为 "CloneKillVerdict"，2.1.1 起改 "TeleVipV1At"）
+    judge = classes_containing(smali_dir, 'TeleVipV1At')
+    if not judge:
+        judge = classes_containing(smali_dir, 'CloneKillVerdict')
     assert len(judge) == 1, f"判决类锚点命中 {len(judge)} 个: {judge}"
     judge = judge[0]
 
-    # 4) 通知弹窗：唯一含 "n0t1ce"
-    notify = classes_containing(smali_dir, 'n0t1ce')
+    # 4) 通知弹窗：唯一含通知日志标记（1.6~2.0.11 为 "n0t1ce"，2.1.1 起改 "cn: dialog skipped"）
+    notify = classes_containing(smali_dir, 'cn: dialog skipped')
+    if not notify:
+        notify = classes_containing(smali_dir, 'n0t1ce')
     assert len(notify) == 1, f"通知类锚点命中 {len(notify)} 个: {notify}"
     notify = notify[0]
 
